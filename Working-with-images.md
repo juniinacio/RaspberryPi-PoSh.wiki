@@ -1,6 +1,6 @@
 This module contains some useful classes that can assist you with creating disk images for your Raspberry Pi.
 
-Follow below steps to manually create a disk image containing for example LibreELEC:
+Follow below steps to manually create a disk image containing for example LibreELEC.
 ```powershell
 # make classes in module available in session
 using module RaspberryPi-PoSh
