@@ -8,7 +8,7 @@ using module RaspberryPi-PoSh
 # create 4gb disk image
 [Utility]::DD('/dev/zero', '/home/ubuntu/images/SD-4gb.img', 1048576, 4gb/1048576)
 
-# get available loop device
+# get free loop device
 $devicePath = [Losetup]::Lookup()
 
 # attach image to loop device
