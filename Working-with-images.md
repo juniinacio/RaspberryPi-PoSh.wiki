@@ -2,7 +2,7 @@ This module contains some useful classes that can assist you with creating disk 
 
 Follow below steps to manually create a disk image containing for example LibreELEC:
 ```powershell
-# make classes in module available in current session
+# make classes in module available in session
 using module RaspberryPi-PoSh
 
 # create 4gb disk image
