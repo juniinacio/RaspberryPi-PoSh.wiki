@@ -1,4 +1,6 @@
-The module contains some useful classes that can assist with provisioning disk images. Follow the here below steps to manually create a disk image where Kodi can be installed.
+This module contains some useful classes that can assist you with creating Kodi disk images for your Raspberry Pi.
+
+Follow below steps to manually create a disk image containing LibreELEC.
 
 ```powershell
 # First we need to make the classes in the module available in the current PowerShell session.
