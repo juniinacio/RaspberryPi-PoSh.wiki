@@ -6,7 +6,7 @@ Follow below steps to manually create a disk image containing for example LibreE
 using module RaspberryPi-PoSh
 
 # create 4gb disk image
-[Utility]::DD('/dev/zero', '/home/ubuntu/images/SD-4gb.img', 1048576, 4gb/1048576)
+[DD]::Copy('/dev/zero', '/home/ubuntu/images/SD-4gb.img', 1048576, 4gb/1048576)
 
 # get free loop device
 $devicePath = [Losetup]::Lookup()
@@ -19,5 +19,8 @@ Install-LibreELEC -SDDevicePath $devicePath -FilePath '/home/ubuntu/downloads/Li
 
 # detach loop device
 [Losetup]::Detach($devicePath)
+
+# write image to SD (optional)
+[DD]::Copy('/home/ubuntu/images/SD-4gb.img', '/dev/mmcblk0', 4mb)
 ```
 That's all Folks!
