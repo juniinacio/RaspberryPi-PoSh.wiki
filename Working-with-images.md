@@ -12,13 +12,13 @@ using module RaspberryPi-PoSh
 $devicePath = [Losetup]::Lookup()
 
 # attach image to loop device
-[Losetup]::Attach($devicePath, '/home/ubuntu/images/SD-4gb.img')
+[Losetup]::Associate($devicePath, '/home/ubuntu/images/SD-4gb.img')
 
 # install LibreELEC
 Install-LibreELEC -SDDevicePath $devicePath -FilePath '/home/ubuntu/downloads/LibreELEC-RPi2.arm-7.0.3.tar'
 
 # detach loop device
-[Losetup]::Detach($devicePath)
+[Losetup]::Disassociate($devicePath)
 
 # write image to SD (optional)
 [DD]::Copy('/home/ubuntu/images/SD-4gb.img', '/dev/mmcblk0', 4mb)
